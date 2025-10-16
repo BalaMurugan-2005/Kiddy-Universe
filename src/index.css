@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* App theme helpers */
+:root {
+	--bg-gradient: radial-gradient(circle at 20% 20%, #ffe2f7 0%, transparent 40%),
+		radial-gradient(circle at 80% 10%, #e3f2ff 0%, transparent 35%),
+		radial-gradient(circle at 10% 80%, #e7ffe3 0%, transparent 35%),
+		radial-gradient(circle at 85% 85%, #fff4cc 0%, transparent 30%);
+}
+
+html, body, #root {
+	height: 100%;
+}
+
+body {
+	@apply bg-white text-gray-800;
+	background-image: var(--bg-gradient);
+	background-attachment: fixed;
+}
+
+.storybook-panel {
+	@apply bg-white/80 backdrop-blur-md rounded-2xl shadow-xl border border-white/50;
+}
+
+
